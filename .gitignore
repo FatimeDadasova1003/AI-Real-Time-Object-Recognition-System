@@ -1,0 +1,4 @@
+.alqo/
+__pycache__/
+*.pt
+*.db
